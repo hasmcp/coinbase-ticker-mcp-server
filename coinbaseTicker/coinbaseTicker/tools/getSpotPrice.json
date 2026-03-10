@@ -1,0 +1,37 @@
+{
+  "name": "getSpotPrice",
+  "title": "Get Spot Price",
+  "description": "Get spot price of crypto asset",
+  "method": 1,
+  "path": "/prices/{cryptoAssetCode}-{fiatCurrency3LetterCode}/spot",
+  "pathArgsJSONSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "cryptoAssetCode": {
+        "type": "string",
+        "description": "crypto asset code"
+      },
+      "fiatCurrency3LetterCode": {
+        "type": "string",
+        "description": "fiat currency3 letter code"
+      }
+    },
+    "required": [
+      "cryptoAssetCode",
+      "fiatCurrency3LetterCode"
+    ]
+  },
+  "queryArgsJSONSchema": null,
+  "reqBodyJSONSchema": null,
+  "headers": [],
+  "interceptors": [
+    {
+      "purpose": 1,
+      "engine": 1,
+      "ioType": 2,
+      "name": "onlyAmount",
+      "code": "to_number(data.amount)"
+    }
+  ]
+}

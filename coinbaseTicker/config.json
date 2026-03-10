@@ -1,0 +1,7 @@
+{
+  "instructions": "## Coinbase Ticker MCP Server\n\nGet current price of crypto assets from Coinbase public ticker. \n\n### Popular Crypto Asset Codes\n\nBTC, ETH, SOL\n\n### Popular Fiat Currency 3 Letter Codes\n\nUSD, EUR, GBP, YEN, INR, TRY\n\n",
+  "name": "coinbaseTicker",
+  "requestHeadersProxyEnabled": false,
+  "version": 2,
+  "visibilityType": 2
+}

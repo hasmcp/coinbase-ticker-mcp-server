@@ -1,0 +1,14 @@
+{
+  "name": "coinbaseTicker",
+  "description": "## Coinbase spot crypto asset price checker\n\nCoinbase Ticker MCP Server uses Coinbase public ticker endpoint to get current crypto asset prices in corresponding fiat currencies. API Key is **NOT** needed! Never share your Coinbase API Key.",
+  "instructions": "## Coinbase Ticker MCP Server\n\nGet current price of crypto assets from Coinbase public ticker. \n\n### Popular Crypto Asset Codes\n\nBTC, ETH, SOL\n\n### Popular Fiat Currency 3 Letter Codes\n\nUSD, EUR, GBP, YEN, INR, TRY\n\n",
+  "baseURL": "https://api.coinbase.com/v2",
+  "documentURL": "",
+  "iconURL": "https://icons.hasmcp.com/icons/providers/04BKB9pUibZ/icon.png",
+  "secretPrefix": "API_COINBASE_COM",
+  "verificationStatus": 2,
+  "apiType": 1,
+  "oauth2Enabled": false,
+  "oauth2ClientID": "***",
+  "oauth2ClientSecret": "***"
+}

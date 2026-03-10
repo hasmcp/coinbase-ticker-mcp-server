@@ -1,0 +1,46 @@
+{
+  "name": "coinbaseTicker",
+  "description": "",
+  "instructions": "## Coinbase Ticker MCP Server\n\nGet current price of crypto assets from Coinbase public ticker. \n\n### Popular Crypto Asset Codes\n\nBTC, ETH, SOL\n\n### Popular Fiat Currency 3 Letter Codes\n\nUSD, EUR, GBP, YEN, INR, TRY\n\n",
+  "requestHeadersProxyEnabled": false,
+  "version": 2,
+  "gitProvider": "github",
+  "gitRepoFullName": "hasmcp/coinbase-ticker-mcp-server",
+  "providers": [
+    {
+      "apiType": 1,
+      "visibilityType": 2,
+      "baseURL": "https://api.coinbase.com/v2",
+      "documentURL": "",
+      "iconURL": "https://icons.hasmcp.com/icons/providers/04BKB9pUibZ/icon.png",
+      "name": "coinbaseTicker",
+      "description": "## Coinbase spot crypto asset price checker\n\nCoinbase Ticker MCP Server uses Coinbase public ticker endpoint to get current crypto asset prices in corresponding fiat currencies. API Key is **NOT** needed! Never share your Coinbase API Key.",
+      "tools": [
+        {
+          "method": 1,
+          "path": "/prices/{cryptoAssetCode}-{fiatCurrency3LetterCode}/spot",
+          "name": "getSpotPrice",
+          "title": "Get Spot Price",
+          "description": "Get spot price of crypto asset",
+          "pathArgsJSONSchema": "ImV5SWtjMk5vWlcxaElqb2lhSFIwY0RvdkwycHpiMjR0YzJOb1pXMWhMbTl5Wnk5a2NtRm1kQzB3Tnk5elkyaGxiV0VqSWl3aWRIbHdaU0k2SW05aWFtVmpkQ0lzSW5CeWIzQmxjblJwWlhNaU9uc2lZM0o1Y0hSdlFYTnpaWFJEYjJSbElqcDdJblI1Y0dVaU9pSnpkSEpwYm1jaUxDSmtaWE5qY21sd2RHbHZiaUk2SW1OeWVYQjBieUJoYzNObGRDQmpiMlJsSW4wc0ltWnBZWFJEZFhKeVpXNWplVE5NWlhSMFpYSkRiMlJsSWpwN0luUjVjR1VpT2lKemRISnBibWNpTENKa1pYTmpjbWx3ZEdsdmJpSTZJbVpwWVhRZ1kzVnljbVZ1WTNreklHeGxkSFJsY2lCamIyUmxJbjE5TENKeVpYRjFhWEpsWkNJNld5Smpjbmx3ZEc5QmMzTmxkRU52WkdVaUxDSm1hV0YwUTNWeWNtVnVZM2t6VEdWMGRHVnlRMjlrWlNKZGZRPT0i",
+          "queryArgsJSONSchema": "ImJuVnNiQT09Ig==",
+          "reqBodyJSONSchema": "ImJuVnNiQT09Ig==",
+          "oauth2Scopes": [
+            ""
+          ],
+          "interceptors": [
+            {
+              "purpose": 1,
+              "engine": 1,
+              "ioType": 2,
+              "name": "onlyAmount",
+              "code": "to_number(data.amount)"
+            }
+          ]
+        }
+      ],
+      "resources": [],
+      "prompts": []
+    }
+  ]
+}
